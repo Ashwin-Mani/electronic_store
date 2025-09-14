@@ -1,0 +1,245 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #1e1e2f;
+    color: #e0dff7;
+}
+header {
+  background: #322d7c;
+  padding: 0 30px;
+}
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 1.9rem;
+  font-weight: 600;
+  color: #e0dff7;
+}
+.logo-ico {
+  font-size: 2.2rem;
+  margin-right: 10px;
+  color: #ffb95e;
+}
+.logo-label {
+  color: #dad3fa;
+}
+/* Buttons for navigation */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.nav-btn, .login-btn, .logout-btn {
+  background: #a593fb;
+  color: #fff;
+  font-weight: 500;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 28px;
+  font-size: 1.1rem;
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(111, 99, 231, 0.35);
+  cursor: pointer;
+  transition: background 0.3s ease;
+  display: inline-block;
+}
+.nav-btn:hover, .login-btn:hover, .logout-btn:hover {
+  background: #8662e7;
+  color: #e0dff7;
+}
+
+.search-bar {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.search-bar input[type="search"] {
+  background: #3d3876;
+  color: #e0dff7;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.09em;
+  padding: 12px 24px;
+  width: 300px;
+  outline: none;
+  margin: 0 14px;
+  transition: box-shadow 0.2s;
+}
+.search-bar input[type="search"]:focus {
+  box-shadow: 0 0 0 2px #7052e4;
+}
+
+
+.cart-ico {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  margin-right: 10px;
+}
+.cart-ico svg {
+  vertical-align: middle;
+}
+
+.logout-btn {
+  background: #a593fb; /* light purple button */
+  color: #fff;
+  font-weight: 500;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 27px;
+  font-size: 1.07em;
+  text-decoration: none;
+  transition: background 0.22s;
+  box-shadow: 0 1px 5px rgba(111, 99, 231, 0.10);
+}
+.logout-btn:hover {
+  background: #8662e7;
+  color: #e0dff7;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 36px auto;
+    padding: 0 14px;
+}
+.card-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    justify-content: flex-start;
+}
+.product-card {
+    background: #2f2e63;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 7px 30px rgba(30, 30, 70, 0.5);
+    display: flex;
+    flex-direction: column;
+    width: 330px;
+    min-height: 410px;
+    color: #e0dff7;
+    transition: box-shadow 0.3s ease;
+}
+.product-card:hover {
+    box-shadow: 0 12px 40px rgba(111, 99, 231, 0.7);
+}
+.product-image {
+    width: 100%;
+    height: 185px;
+    object-fit: cover;
+    background: #474773;
+    border-bottom: 1.5px solid #403f82;
+}
+.product-card-body {
+    padding: 18px 18px 0 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.product-head {
+    font-size: 1.28rem;
+    margin: 0 0 8px 0;
+    color: #ddd9ff;
+}
+.product-desc {
+    color: #bbb9f7;
+    font-size: 0.93rem;
+    margin-bottom: 14px;
+    min-height: 44px;
+}
+.product-price {
+    display: inline-block;
+    font-size: 1.7rem;
+    color: #9b8eff;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+.product-stock {
+    float: right;
+    color: #aaa8c8;
+    font-size: 1rem;
+}
+.view-btn {
+    display: block;
+    margin-top: 25px;
+    margin-bottom: 14px;
+    background: #6f63e7;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 0;
+    text-align: center;
+    font-size: 1.13rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background .2s;
+}
+.view-btn:hover {
+    background: #5547c9;
+    color: #e1dcff;
+}
+
+/* Product detail panel */
+.details-panel {
+    background: #2f2e63;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(111, 99, 231, 0.6);
+    max-width: 520px;
+    margin: 60px auto;
+    padding: 32px;
+    color: #e0dff7;
+    font-size: 1.15rem;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+.details-panel img {
+    width: 100%;
+    border-radius: 9px;
+    margin-bottom: 22px;
+    object-fit: cover;
+}
+.btn-row {
+    margin-top: 28px;
+    display: flex;
+    gap: 18px;
+}
+.d-btn {
+    flex: 1;
+    background: #6f63e7;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 13px 0;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+    text-decoration: none;
+    font-size: 1rem;
+    text-align: center;
+}
+.d-btn.buy {
+    background: #30bc7a;
+    color: white;
+}
+.d-btn.back {
+    background: #262e3f;
+    color: #bbb9f7;
+}
+.d-btn:hover {
+    opacity: 0.85;
+}
+.success-msg {
+    color: #4ae2b4;
+    margin-bottom: 12px;
+    font-weight: 700;
+}

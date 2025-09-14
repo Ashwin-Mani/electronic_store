@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #1e1e2f;
+}
+.split-left, .split-right {
+    position: fixed;
+    width: 50%;
+    height: 100vh;
+    top: 0;
+}
+.split-left {
+    left: 0;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.split-right {
+    right: 0;
+    background: #6f63e7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.login-content {
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+}
+h2 {
+    color: #6f63e7;
+    font-size: 2em;
+    margin-bottom: 12px;
+}
+label {
+    color: #333;
+    font-weight: 500;
+    margin-bottom: 7px;
+}
+input[type="text"], input[type="password"] {
+    width: 98%;
+    padding: 10px;
+    border: 1px solid #d1c4e9;
+    border-radius: 5px;
+    margin-bottom: 16px;
+    font-size: 15px;
+    background: #f7f6fa;
+}
+.btn {
+    background: #6f63e7;
+    border: none;
+    color: white;
+    padding: 11px 0;
+    border-radius: 5px;
+    width: 100%;
+    font-size: 17px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.btn:hover {
+    background: #5547c9;
+}
+.row {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+a {
+    color: #6f63e7;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+.illustration {
+    width: 270px;
+    height: 330px;
+    background: url('../images/login_vector.png') no-repeat center center / contain;
+}
